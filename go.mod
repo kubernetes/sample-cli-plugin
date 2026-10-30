@@ -9,8 +9,8 @@ godebug default=go1.27
 require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
-	k8s.io/cli-runtime v0.0.0-20261024002622-1af2b401a0e7
-	k8s.io/client-go v0.0.0-20261023232832-4e255c3a1194
+	k8s.io/cli-runtime v0.0.0-20261102174319-a453ae24a93d
+	k8s.io/client-go v0.0.0-20261102165358-264b41154a0d
 )
 
 require (
@@ -39,7 +39,7 @@ require (
 	github.com/xlab/treeprint v1.2.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/net v0.61.0 // indirect
+	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
@@ -49,8 +49,8 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
-	k8s.io/api v0.0.0-20261023232138-4aafda5c5cf5 // indirect
-	k8s.io/apimachinery v0.0.0-20261023231642-daa7d83b88ed // indirect
+	k8s.io/api v0.0.0-20261102164818-232f8158c4af // indirect
+	k8s.io/apimachinery v0.0.0-20261102164403-9b85b23ad678 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603 // indirect
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd // indirect
