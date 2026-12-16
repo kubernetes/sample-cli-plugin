@@ -50,7 +50,7 @@ require (
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	k8s.io/api v0.0.0-20261216214330-6083cde4d8b9 // indirect
-	k8s.io/apimachinery v0.0.0-20261216213845-79e0e1c7dde8 // indirect
+	k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603 // indirect
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd // indirect
